@@ -10,6 +10,4 @@ check [this](https://www.hackerrank.com/challenges/text-wrap/problem) to solve i
    >> Input: The first line contains the integer N , the number of students. The next N lines contains the name and marks 
      obtained by that student separated by a space. The final line contains the name of a particular student previously 
       listed.
-       
-
-      [click-this](https://www.hackerrank.com/challenges/finding-the-percentage/problem)click-this for hacker rank site 
+       [click-this](https://www.hackerrank.com/challenges/finding-the-percentage/problem)for hacker rank site 
