@@ -12,4 +12,4 @@ check [this](https://www.hackerrank.com/challenges/text-wrap/problem) to solve i
       listed.
        
 
-      [click-this](https://www.hackerrank.com/challenges/finding-the-percentage/problem) for hacker rank site 
+      [click-this](https://www.hackerrank.com/challenges/finding-the-percentage/problem)click-this for hacker rank site 
